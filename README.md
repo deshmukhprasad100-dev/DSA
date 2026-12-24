@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0319-bulb-switcher) |
 ## Recursion
 |  |
 | ------- |
@@ -25,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

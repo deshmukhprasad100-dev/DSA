@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -43,4 +44,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0672-bulb-switcher-ii) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->

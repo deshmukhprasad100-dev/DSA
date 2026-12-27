@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -56,4 +58,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

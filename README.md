@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0136-single-number) |
 | [0672-bulb-switcher-ii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0136-single-number) |
 | [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting

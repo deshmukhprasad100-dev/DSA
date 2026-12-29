@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0319-bulb-switcher) |
+| [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0002-add-two-numbers) |
+| [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Brainteaser
 |  |
@@ -64,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

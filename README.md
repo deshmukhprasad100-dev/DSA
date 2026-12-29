@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0136-single-number) |
 | [0672-bulb-switcher-ii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0136-single-number) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
@@ -73,4 +76,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0509-fibonacci-number) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->

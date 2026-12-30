@@ -21,11 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0136-single-number) |
 | [0260-single-number-iii](https://github.com/deshmukhprasad100-dev/DSA/tree/master/0260-single-number-iii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -90,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/deshmukhprasad100-dev/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/deshmukhprasad100-dev/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
